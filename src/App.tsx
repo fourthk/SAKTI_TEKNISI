@@ -14,7 +14,7 @@ import ImplementationResults from "./pages/ImplementationResults";
 import ImplementationDetail from "./pages/ImplementationDetail";
 import CMDB from "./pages/CMDB";
 import CMDBCategory from "./pages/CMDBCategory";
-import CMDBSubcategory from "./pages/CMDBSubcategory";
+import CMDBSubcategory from "./pages/CMDBSubCategory";
 import CMDBDetail from "./pages/CMDBDetail";
 import CMDBEdit from "./pages/CMDBEdit";
 import CMDBHistory from "./pages/CMDBHistory";
