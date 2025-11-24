@@ -143,18 +143,6 @@ const CreateSchedule = () => {
           </div>
 
           <div>
-            <Label htmlFor="lokasi">Lokasi *</Label>
-            <Input
-              id="lokasi"
-              value={formData.lokasi}
-              onChange={(e) =>
-                setFormData({ ...formData, lokasi: e.target.value })
-              }
-              placeholder="Masukkan lokasi implementasi"
-            />
-          </div>
-
-          <div>
             <Label htmlFor="catatan">Catatan</Label>
             <Textarea
               id="catatan"
